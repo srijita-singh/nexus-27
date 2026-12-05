@@ -31,3 +31,7 @@ First standalone release. The research snapshot is dated 4 December 2026.
 ### Release verification
 
 Offline end-to-end checks covered desktop, tablet and phone widths, every navigation destination and every supplied record dialog. Financial test cases checked exact outputs, unknown costs, itemised/aggregate exclusivity, award duration and currency stress. Import/export tests restored personal data after a reset and confirmed that invalid input left the prior workspace intact. The optional provider protocol was tested against a mock. See the README for tested browser scope.
+
+## Development milestone 1.1 · 5 December 2026
+
+Expanded the public research catalogue, added dated corrections, linked source records, preserved all 484 baseline records, and replaced fixed dashboard counts with catalogue totals. See RESEARCH_REPORT.md for destination-level coverage. The production release remains v1.0.0.
