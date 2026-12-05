@@ -10,6 +10,9 @@ First standalone release. The research snapshot is dated 4 December 2026.
 - Replaced the fixed graduation result with a check against locally entered evidence.
 - Added static sharing metadata, a 1200 × 630 banner, launcher icons and GitHub Pages entry point.
 
+- Enabled publication from the main branch root with HTTPS and captured fresh public screenshots.
+- Verified the public app at five viewport widths online and offline, including all 484 record dialogs.
+
 ### Original snapshot integration
 
 - Integrated the two supplied JSON files in the existing 31-dataset architecture. Preserved all 484 category records, supplied IDs, source references, null values, classifications, timestamps, metadata and five FX assumptions.

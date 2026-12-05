@@ -7,6 +7,14 @@ Application release 1.0.0 · Research snapshot 4 December 2026
 
 [Open NEXUS / 27](https://srijita-singh.github.io/nexus-27/) · [Download the standalone edition](https://github.com/srijita-singh/nexus-27/releases/tag/v1.0.0) · [Data dictionary](DATA_DICTIONARY.md) · [Changelog](CHANGELOG.md)
 
+## Screenshots
+
+The public command centre at desktop and phone widths, captured from the deployed application with a fresh workspace.
+
+![Desktop command centre](assets/desktop.png)
+
+[View the mobile screenshot](assets/mobile.png) · [Release QA](QA.md)
+
 ## Architecture
 
 GitHub Pages serves the static HTML entry point from the root of the production branch. Vanilla JavaScript renders 17 modules from an embedded JSON snapshot. The geometric map, CSS, calculations and search index run locally. The assets directory contains sharing artwork and launcher icons. No build step or server-side account is required.
@@ -109,4 +117,4 @@ The application embeds all 484 supplied records and all 79 supplied source entri
 
 Germany’s report gives €11,904 annually and €1,091 monthly. The annual amount divided by 12 is €992. Both reported figures remain visible. Verify the applicable rule and date with the authority. Programme-specific coverage is concentrated in Germany, Italy and KAUST. The source archive supplies no comparable cross-country series of graduate net salaries.
 
-Browser verification used Chromium 158 with networking disabled at 1440 × 930, 768 × 1024 and 390 × 844. Tests exercised all 17 modules, all 484 record dialogs, searches, filters, comparisons, eligibility states, calendar and project edits, housing transfers, work income, financial calculations, printable output, CSV downloads, workspace restore and invalid-import handling. Storage denial and an optional mock-provider call were tested in isolated contexts. Desktop and mobile browser engines other than Chromium were not independently exercised.
+Browser verification used Chromium 158 with networking disabled in the original private release. The public release was tested both offline and on GitHub Pages at widths of 1440, 1280, 768, 390 and 360 CSS pixels. Tests exercised all 17 modules, all 484 record dialogs, searches, filters, comparisons, eligibility states, calendar and project edits, housing transfers, work income, financial calculations, printable output, CSV downloads, workspace restore and invalid-import handling. Storage denial and an optional mock-provider call were tested in isolated contexts. Desktop and mobile browser engines other than Chromium were not independently exercised.
