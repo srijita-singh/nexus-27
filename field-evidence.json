@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "fields": {
+    "programmes": {
+      "pg-helsinki-fi-f25168f39ae852": {
+        "title": [
+          {
+            "value": "Data Science",
+            "status": "VERIFIED",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ],
+        "tuition": [
+          {
+            "value": "EUR 15,000 per academic year for fee-liable students",
+            "status": "PARTIAL",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": true
+          }
+        ],
+        "tuition_amount": [
+          {
+            "value": 15000,
+            "status": "VERIFIED",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ],
+        "tuition_period": [
+          {
+            "value": "year",
+            "status": "VERIFIED",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ],
+        "tuition_currency": [
+          {
+            "value": "EUR",
+            "status": "VERIFIED",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ],
+        "deadline": [
+          {
+            "value": "2027-01-19",
+            "status": "VERIFIED",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ],
+        "opening_date": [
+          {
+            "value": "2027-01-05",
+            "status": "VERIFIED",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ],
+        "verification_scope": [
+          {
+            "value": "Fee applies to fee-liable non-EU/EEA students. Deadline at 15:00 local time.",
+            "status": "PARTIAL",
+            "source_url": "https://github.com/srijita-singh/nexus-27/blob/v2.0.0/NEXUS_27_RESEARCH.json",
+            "source_type": "archive",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": true
+          },
+          {
+            "value": "The application period ends at 23:59 (UTC+02:00) on 19 January 2027.",
+            "status": "PARTIAL",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": true
+          }
+        ]
+      },
+      "pg-hku-hk-c7a10cc9ea386a": {
+        "tuition": [
+          {
+            "value": "Proposed HKD 369,000 total for non-local students",
+            "status": "PARTIAL",
+            "source_url": "https://mdasc.cds.hku.hk/programme-2027-28/",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": true
+          }
+        ],
+        "tuition_amount": [
+          {
+            "value": 369000,
+            "status": "PARTIAL",
+            "source_url": "https://mdasc.cds.hku.hk/programme-2027-28/",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ],
+        "tuition_period": [
+          {
+            "value": "entire programme",
+            "status": "PARTIAL",
+            "source_url": "https://mdasc.cds.hku.hk/programme-2027-28/",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ],
+        "tuition_currency": [
+          {
+            "value": "HKD",
+            "status": "PARTIAL",
+            "source_url": "https://mdasc.cds.hku.hk/programme-2027-28/",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ]
+      },
+      "pg-helsinki-fi-445ddaa59df684": {
+        "title": [
+          {
+            "value": "Computer Science",
+            "status": "VERIFIED",
+            "source_url": "https://www.helsinki.fi/en/degree-programmes/computer-science-masters-programme",
+            "source_type": "university",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ]
+      }
+    },
+    "student_visa_rules": {
+      "visa-DE": {
+        "proof_amount": [
+          {
+            "value": 11904,
+            "status": "VERIFIED",
+            "source_url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying",
+            "source_type": "government",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": false
+          }
+        ]
+      }
+    },
+    "post_study_work": {
+      "post-GB": {
+        "pathway": [
+          {
+            "value": "18 months for non-doctoral Graduate visa applications on or after 1 January 2027.",
+            "status": "PARTIAL",
+            "source_url": "https://www.gov.uk/graduate-visa",
+            "source_type": "government",
+            "retrieved_on": "2026-12-06",
+            "last_reviewed_on": "2026-12-06",
+            "ai_summarised": true
+          }
+        ]
+      }
+    }
+  }
+}
