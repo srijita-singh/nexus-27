@@ -1,5 +1,25 @@
 # NEXUS / 27 changelog
 
+## 2.0.0 · 6 December 2026
+
+- Expanded the source-linked catalogue to 41 datasets and 831 sources, retaining the public v1 baseline. Added evidence for city costs, post-study routes, employment and time-sensitive corrections.
+- Added a weekly learning planner, language subskills, applied project tasks, private applicant evidence and seven editable pathway comparisons.
+- Added offer comparisons, preparation dossiers, calendar downloads, loan and cash-flow modelling, housing shortlists and additional offline assistant answers.
+- Added a scoped PWA, installable icons, an update prompt, versioned workspace migration, release artwork and a research maintenance module with validated local imports.
+- Added subject datasets, the standalone download, evidence review, migration notes, regression tests and research validation.
+
+### Development checkpoints
+
+| Version | Saved scope |
+|---|---|
+| 1.1 | Research expansion and provenance |
+| 1.2 | Skills, course workload, language practice and projects |
+| 1.3 | Applicant evidence and pathway comparisons |
+| 1.4 | Application dossiers, offers and calendar export |
+| 1.5 | Financial and employment scenarios, housing and assistant |
+| 1.6 | Offline installation, cache management and branding |
+| 1.7 | Research coverage, source inspection and local amendments |
+
 ## 1.0.0 · 5 December 2026
 
 First standalone release. The research snapshot is dated 4 December 2026.
