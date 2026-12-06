@@ -37,7 +37,7 @@
     ],
     "validation_scope": "JSON syntax, all 31 dataset names, uniqueness within each dataset, source references, standalone/embedded source consistency, ZIP CRC and byte equality. Not a fresh fact check.",
     "public_edition": "Personal details and identifying text have been removed. One unreferenced applicant-profile ID is anonymised. All source records retain their supplied content and order.",
-    "edition": "Development research expansion",
+    "edition": "Public edition 2.0.0",
     "expansion_date": "2026-12-05",
     "coverage_note": "The v1 provenance block documents the original 4 December snapshot. New records carry their own status and date. A listed degree or scholarship does not establish an open intake.",
     "record_counts": {
@@ -52,34 +52,36 @@
       "part_time_jobs": 26,
       "student_visa_rules": 26,
       "post_study_work": 26,
-      "career_prospects": 10,
+      "career_prospects": 11,
       "admission_requirements": 282,
       "reddit_insights": 117,
-      "application_deadlines": 9,
+      "application_deadlines": 10,
       "preparation_roadmap": 5,
       "risks_and_tips": 8,
-      "sources": 750,
+      "sources": 831,
       "technical_skills": 83,
       "programming_languages": 6,
       "ai_ml_skills": 11,
       "data_engineering_skills": 10,
       "research_skills": 6,
       "certifications": 1,
-      "learning_resources": 114,
+      "learning_resources": 120,
       "language_requirements": 16,
       "language_examinations": 8,
       "country_language_matrix": 29,
       "portfolio_projects": 20,
       "learning_roadmap": 5,
-      "skill_priority_matrix": 43,
-      "research_revisions": 5,
-      "housing_evidence": 25,
+      "skill_priority_matrix": 83,
+      "research_revisions": 12,
+      "housing_evidence": 26,
       "employment_evidence": 26,
       "finance_evidence": 2,
-      "salary_benchmarks": 3,
-      "job_market_evidence": 1,
-      "language_resources": 8,
-      "country_cost_breakdowns": 26
+      "salary_benchmarks": 4,
+      "job_market_evidence": 3,
+      "language_resources": 18,
+      "country_cost_breakdowns": 26,
+      "city_profiles": 26,
+      "graduate_routes": 26
     },
     "source_backlinks": {
       "ref-1": [
@@ -200,7 +202,8 @@
         "post_study_work|post-NL"
       ],
       "ref-31": [
-        "post_study_work|post-GB"
+        "post_study_work|post-GB",
+        "graduate_routes|graduate-GB"
       ],
       "ref-32": [
         "learning_resources|google-machine-learning-crash-course"
@@ -328,7 +331,8 @@
         "post_study_work|post-SE"
       ],
       "report-turn863344search5": [
-        "post_study_work|post-FI"
+        "post_study_work|post-FI",
+        "graduate_routes|graduate-FI"
       ],
       "report-turn289419search5": [
         "post_study_work|post-IE"
@@ -651,8 +655,7 @@
       ],
       "src-b62352dcf8cbd1": [
         "universities|uni-nus-edu-sg",
-        "programmes|pg-nus-edu-sg-c94976e563376c",
-        "admission_requirements|entry-pg-nus-edu-sg-c94976e563376c"
+        "programmes|pg-nus-edu-sg-c94976e563376c"
       ],
       "src-a14de72acd4780": [
         "universities|uni-nycu-edu-tw",
@@ -1751,7 +1754,8 @@
       ],
       "src-0f8183bc2373a3": [
         "employment_evidence|topics-ie-work-ireland-student-permission-review",
-        "country_cost_breakdowns|cost-IE"
+        "country_cost_breakdowns|cost-IE",
+        "graduate_routes|graduate-IE"
       ],
       "src-581003e0fe7d30": [
         "employment_evidence|topics-gb-work-united-kingdom-student-permission-review",
@@ -2386,7 +2390,8 @@
         "scholarships|award-university-of-otago-global-master-s-scholarship"
       ],
       "src-134a9b288b935d": [
-        "scholarships|award-kth-scholarship"
+        "scholarships|award-kth-scholarship",
+        "application_deadlines|date-kth-award"
       ],
       "src-29265c089b56ff": [
         "scholarships|award-radboud-scholarship-programme"
@@ -3024,7 +3029,14 @@
         "technical_skills|rolling-aggregates",
         "portfolio_projects|lab-return-adjusted-retail-margin-dashboard",
         "portfolio_projects|lab-repeat-customer-cohort-retention",
-        "portfolio_projects|lab-replayable-incremental-warehouse"
+        "portfolio_projects|lab-replayable-incremental-warehouse",
+        "skill_priority_matrix|priority-window-functions",
+        "skill_priority_matrix|priority-cohort-analysis",
+        "skill_priority_matrix|priority-dimensional-modelling",
+        "skill_priority_matrix|priority-metric-definitions",
+        "skill_priority_matrix|priority-revenue-reconciliation",
+        "skill_priority_matrix|priority-null-and-duplicate-auditing",
+        "skill_priority_matrix|priority-rolling-aggregates"
       ],
       "uci-wine": [
         "technical_skills|ordinal-regression",
@@ -3035,7 +3047,14 @@
         "technical_skills|feature-sensitivity",
         "technical_skills|distribution-shift",
         "portfolio_projects|lab-ordinal-quality-modelling",
-        "portfolio_projects|lab-counterfactual-feature-sensitivity"
+        "portfolio_projects|lab-counterfactual-feature-sensitivity",
+        "skill_priority_matrix|priority-ordinal-regression",
+        "skill_priority_matrix|priority-experimental-design",
+        "skill_priority_matrix|priority-bootstrap-intervals",
+        "skill_priority_matrix|priority-ablation-studies",
+        "skill_priority_matrix|priority-regression-diagnostics",
+        "skill_priority_matrix|priority-feature-sensitivity",
+        "skill_priority_matrix|priority-distribution-shift"
       ],
       "uci-ucidry": [
         "technical_skills|probability-calibration",
@@ -3046,7 +3065,14 @@
         "technical_skills|hyperparameter-search",
         "technical_skills|model-serialisation",
         "portfolio_projects|lab-calibrated-crop-classification",
-        "portfolio_projects|lab-feature-extractor-parity-study"
+        "portfolio_projects|lab-feature-extractor-parity-study",
+        "skill_priority_matrix|priority-probability-calibration",
+        "skill_priority_matrix|priority-multiclass-evaluation",
+        "skill_priority_matrix|priority-cross-validation-design",
+        "skill_priority_matrix|priority-class-imbalance",
+        "skill_priority_matrix|priority-pipeline-composition",
+        "skill_priority_matrix|priority-hyperparameter-search",
+        "skill_priority_matrix|priority-model-serialisation"
       ],
       "uci-uci-text": [
         "technical_skills|text-normalisation",
@@ -3057,7 +3083,14 @@
         "technical_skills|duplicate-aware-splitting",
         "technical_skills|abstention-thresholds",
         "portfolio_projects|lab-sms-spam-under-changing-vocabulary",
-        "portfolio_projects|lab-retrieval-evaluation-for-message-triage"
+        "portfolio_projects|lab-retrieval-evaluation-for-message-triage",
+        "skill_priority_matrix|priority-text-normalisation",
+        "skill_priority_matrix|priority-character-n-grams",
+        "skill_priority_matrix|priority-sparse-vector-retrieval",
+        "skill_priority_matrix|priority-similarity-search",
+        "skill_priority_matrix|priority-ranking-evaluation",
+        "skill_priority_matrix|priority-duplicate-aware-splitting",
+        "skill_priority_matrix|priority-abstention-thresholds"
       ],
       "uci-ucipower": [
         "technical_skills|time-series-backtesting",
@@ -3068,7 +3101,14 @@
         "technical_skills|incident-investigation",
         "technical_skills|missing-interval-detection",
         "portfolio_projects|lab-household-load-forecasting",
-        "portfolio_projects|lab-meter-data-quality-monitor"
+        "portfolio_projects|lab-meter-data-quality-monitor",
+        "skill_priority_matrix|priority-time-series-backtesting",
+        "skill_priority_matrix|priority-temporal-joins",
+        "skill_priority_matrix|priority-batch-idempotency",
+        "skill_priority_matrix|priority-data-contracts",
+        "skill_priority_matrix|priority-schema-evolution",
+        "skill_priority_matrix|priority-incident-investigation",
+        "skill_priority_matrix|priority-missing-interval-detection"
       ],
       "uci-occupancy": [
         "technical_skills|latency-benchmarking",
@@ -3077,9 +3117,286 @@
         "technical_skills|service-health-checks",
         "technical_skills|resource-budgeting",
         "portfolio_projects|lab-sensor-model-deployment-budget",
-        "portfolio_projects|lab-indoor-sensor-ablation"
+        "portfolio_projects|lab-indoor-sensor-ablation",
+        "skill_priority_matrix|priority-latency-benchmarking",
+        "skill_priority_matrix|priority-memory-profiling",
+        "skill_priority_matrix|priority-inference-parity",
+        "skill_priority_matrix|priority-service-health-checks",
+        "skill_priority_matrix|priority-resource-budgeting"
+      ],
+      "src-d5f47fef85b679": [
+        "programmes|pg-auckland-ac-nz-c7a10cc9ea386a"
+      ],
+      "src-1fb691f542021d": [
+        "research_revisions|ca-proof-2026"
+      ],
+      "src-80fa58b7b29fb9": [
+        "research_revisions|uk-proof-region"
+      ],
+      "src-3e43faad03aad7": [
+        "research_revisions|fi-proof-duration"
+      ],
+      "src-4af29e90638ee9": [
+        "research_revisions|nz-proof-pathway"
+      ],
+      "src-b62791f6ed4a23": [
+        "country_cost_breakdowns|cost-DE",
+        "city_profiles|city-DE"
+      ],
+      "src-ef2221021c39ce": [
+        "country_cost_breakdowns|cost-FI",
+        "city_profiles|city-FI"
+      ],
+      "src-54966e2617bb66": [
+        "housing_evidence|trondheim-sit",
+        "country_cost_breakdowns|cost-NO",
+        "city_profiles|city-NO"
+      ],
+      "src-24c5966a177efd": [
+        "country_cost_breakdowns|cost-BE",
+        "city_profiles|city-BE"
+      ],
+      "src-7f2cbc3dac5bbe": [
+        "country_cost_breakdowns|cost-CA",
+        "city_profiles|city-CA"
+      ],
+      "src-6ad06c38baef7e": [
+        "country_cost_breakdowns|cost-SE",
+        "city_profiles|city-SE"
+      ],
+      "src-f8b28f088ef4b9": [
+        "country_cost_breakdowns|cost-FR",
+        "city_profiles|city-FR"
+      ],
+      "src-6f532e68d76568": [
+        "country_cost_breakdowns|cost-GB",
+        "city_profiles|city-GB"
+      ],
+      "src-88252951e5f62b": [
+        "country_cost_breakdowns|cost-IT",
+        "city_profiles|city-IT"
+      ],
+      "src-9339d81537d4e1": [
+        "country_cost_breakdowns|cost-TW",
+        "city_profiles|city-TW"
+      ],
+      "src-72651dc85f52f2": [
+        "country_cost_breakdowns|cost-JP",
+        "city_profiles|city-JP"
+      ],
+      "src-8124c933e633da": [
+        "country_cost_breakdowns|cost-KR",
+        "city_profiles|city-KR"
+      ],
+      "src-f6b71eff95cfd2": [
+        "country_cost_breakdowns|cost-SG",
+        "city_profiles|city-SG"
+      ],
+      "src-61fede4200aa81": [
+        "country_cost_breakdowns|cost-IE",
+        "city_profiles|city-IE"
+      ],
+      "src-c885b2f5c81fcf": [
+        "country_cost_breakdowns|cost-CH",
+        "city_profiles|city-CH"
+      ],
+      "src-559a1a85d772fd": [
+        "country_cost_breakdowns|cost-MY",
+        "city_profiles|city-MY"
+      ],
+      "src-1acc68db8c9db6": [
+        "country_cost_breakdowns|cost-HK",
+        "city_profiles|city-HK"
+      ],
+      "src-ae26f18bef79cf": [
+        "country_cost_breakdowns|cost-AU",
+        "city_profiles|city-AU"
+      ],
+      "src-1d06e7cacac8f4": [
+        "country_cost_breakdowns|cost-NZ",
+        "city_profiles|city-NZ"
+      ],
+      "src-e0c3e470b65878": [
+        "country_cost_breakdowns|cost-AT",
+        "city_profiles|city-AT"
+      ],
+      "src-f0cbcf22adfbd4": [
+        "country_cost_breakdowns|cost-SA",
+        "city_profiles|city-SA"
+      ],
+      "src-d83786b5f7fc62": [
+        "country_cost_breakdowns|cost-PL",
+        "city_profiles|city-PL"
+      ],
+      "src-3cb9d4cd6a01bb": [
+        "country_cost_breakdowns|cost-US",
+        "city_profiles|city-US"
+      ],
+      "src-7e44217248e16d": [
+        "country_cost_breakdowns|cost-DK",
+        "city_profiles|city-DK"
+      ],
+      "src-ca19d1070d7792": [
+        "graduate_routes|graduate-DE"
+      ],
+      "src-01308597f7947c": [
+        "graduate_routes|graduate-AT"
+      ],
+      "src-8307adea888c70": [
+        "graduate_routes|graduate-PL"
+      ],
+      "src-3cfdd348729e93": [
+        "graduate_routes|graduate-CH"
+      ],
+      "src-b7eaa150872af4": [
+        "graduate_routes|graduate-HK"
+      ],
+      "src-a0cf1db61ef3f5": [
+        "graduate_routes|graduate-MY"
+      ],
+      "src-7e8b98f8bfc05e": [
+        "graduate_routes|graduate-NL"
+      ],
+      "src-6baabbc91ecf76": [
+        "graduate_routes|graduate-NZ"
+      ],
+      "src-4b2ca9b80a9d33": [
+        "graduate_routes|graduate-AU"
+      ],
+      "src-c55523ccc43d4c": [
+        "graduate_routes|graduate-IT"
+      ],
+      "src-774626fa480a90": [
+        "graduate_routes|graduate-BE"
+      ],
+      "src-df3502bb78fcc0": [
+        "graduate_routes|graduate-FR"
+      ],
+      "src-4ff899df7f45ad": [
+        "graduate_routes|graduate-CA"
+      ],
+      "src-5c80d8f85f608f": [
+        "graduate_routes|graduate-SG"
+      ],
+      "src-1c276413787c4b": [
+        "graduate_routes|graduate-TW"
+      ],
+      "src-492da168b4d34b": [
+        "graduate_routes|graduate-KR"
+      ],
+      "src-779b955d57e71a": [
+        "graduate_routes|graduate-JP"
+      ],
+      "src-f21c02bbbdf540": [
+        "graduate_routes|graduate-NO"
+      ],
+      "src-fe786963d443ee": [
+        "graduate_routes|graduate-DK"
+      ],
+      "src-747d3cd729f826": [
+        "graduate_routes|graduate-SE"
+      ],
+      "src-f5416f490de114": [
+        "graduate_routes|graduate-AE"
+      ],
+      "src-c93c66d0d89c96": [
+        "language_resources|guide-it-exam"
+      ],
+      "src-d3386d226bf88a": [
+        "language_resources|guide-dutch-exam"
+      ],
+      "src-c624941f25cec4": [
+        "language_resources|guide-swed-exam"
+      ],
+      "src-f45ff4d5091b21": [
+        "language_resources|guide-norway-exam"
+      ],
+      "src-551f9062885bd3": [
+        "language_resources|guide-danish-exam"
+      ],
+      "src-fba092e72f102e": [
+        "language_resources|guide-finn-exam"
+      ],
+      "src-47659e9ce27c4e": [
+        "language_resources|guide-hk-exam"
+      ],
+      "src-f2eb98257b0d1f": [
+        "language_resources|guide-malay-exam"
+      ],
+      "src-837d8faf5d0edc": [
+        "language_resources|guide-arabic-exam"
+      ],
+      "src-e886d60da7df23": [
+        "language_resources|guide-pol-exam"
+      ],
+      "src-e7c66bbb9422bc": [
+        "learning_resources|course-extra-coursera"
+      ],
+      "src-8ef813e25ace40": [
+        "learning_resources|course-extra-dlai"
+      ],
+      "src-8fd33790d5ecbd": [
+        "learning_resources|course-extra-edx"
+      ],
+      "src-1323008e1f6050": [
+        "learning_resources|course-extra-fcc"
+      ],
+      "src-2cf0c9361ebd87": [
+        "learning_resources|course-extra-stanford"
+      ],
+      "src-bfa5415d9397e0": [
+        "learning_resources|course-extra-trainingg"
+      ],
+      "src-d8e55591f3fcfa": [
+        "salary_benchmarks|salary-AU-programmers"
+      ],
+      "src-322f17179657d7": [
+        "job_market_evidence|posting-junior-data-analyst"
+      ],
+      "src-9fd9d7cf42ef3a": [
+        "job_market_evidence|posting-associate-ai-engineer"
+      ],
+      "src-32c5d1b3ef9121": [
+        "programmes|pg-tudelft-nl-8fb60bc98e1bbe",
+        "country_cost_breakdowns|cost-NL",
+        "city_profiles|city-NL"
+      ],
+      "src-cfe334597cb792": [
+        "country_cost_breakdowns|cost-AE",
+        "city_profiles|city-AE"
+      ],
+      "src-6f5512289212c7": [
+        "graduate_routes|graduate-US"
+      ],
+      "src-6bc28c4118bf20": [
+        "graduate_routes|graduate-SA"
+      ],
+      "src-17b166acc3bc2b": [
+        "programmes|pg-nus-edu-sg-c94976e563376c",
+        "admission_requirements|entry-pg-nus-edu-sg-c94976e563376c"
+      ],
+      "src-e1e9c0499a9cb7": [
+        "programmes|pg-nus-edu-sg-c94976e563376c"
+      ],
+      "src-2934b6b5628a48": [],
+      "src-bdcb13b82585ac": [
+        "research_revisions|kaust-english"
+      ],
+      "src-98470ff4bc64de": [
+        "research_revisions|ntnu-intake"
+      ],
+      "src-f37323d7a3665f": [
+        "programmes|pg-dtu-dk-7c839c0fb4a71e",
+        "programmes|pg-dtu-dk-34f5b617512b9a"
+      ],
+      "src-17344c4fc15174": [
+        "research_revisions|tum-tuition"
+      ],
+      "src-ab73ac7ec65cb7": [
+        "scholarships|award-government-of-ireland-international-education-scholarship"
       ]
-    }
+    },
+    "latest_review": "2026-12-06"
   },
   "sources": [
     {
@@ -5685,7 +6002,7 @@
     },
     {
       "id": "src-296126633a7afb",
-      "title": "# Institute of Data Science Master's Program",
+      "title": "National Cheng Kung University · 2028 DG 1.pdf",
       "page": null,
       "sources": [],
       "status": "Official source",
@@ -16683,7 +17000,7 @@
     },
     {
       "id": "src-e87f0b5071ae0d",
-      "title": "# 6. Thesis Submission Qualification Exam (TSQE) (M.S)",
+      "title": "cse.snu.ac.kr · CSE Graduate%20degree%20requirements.pdf",
       "page": null,
       "sources": [],
       "status": "Official source",
@@ -16800,6 +17117,1464 @@
       "publication_date": null,
       "reliability": "primary_publisher",
       "citation_numbers": []
+    },
+    {
+      "id": "src-d5f47fef85b679",
+      "title": "MDataSci - Master of Data Science",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://study.auckland.ac.nz/ords/r/uoa/catalogue/Program?p5_code=MDataSci",
+      "publisher": "study.auckland.ac.nz",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-1fb691f542021d",
+      "title": "Study permit: Get the right documents - Proof of financial support - Canada.ca",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+      "publisher": "www.canada.ca",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-80fa58b7b29fb9",
+      "title": "Student visa : Money you need - GOV.UK",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.gov.uk/student-visa/money",
+      "publisher": "www.gov.uk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-3e43faad03aad7",
+      "title": "Income requirement for students | Maahanmuuttovirasto",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://migri.fi/en/income-requirement-for-students",
+      "publisher": "migri.fi",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-4af29e90638ee9",
+      "title": "Pathway Student Visa » Immigration New Zealand",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.immigration.govt.nz/visas/pathway-student-visa/",
+      "publisher": "www.immigration.govt.nz",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-b62791f6ed4a23",
+      "title": "Preparing for your stay at TUM - International exchange students - TUM Global",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.global.tum.de/en/global/exchangestudents/general-information-for-international-students/preparing-your-stay/",
+      "publisher": "www.global.tum.de",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-ef2221021c39ce",
+      "title": "Living in Helsinki | Instructions | Studies Service | University of Helsinki",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://studies.silta.helsinki.fi/instructions/article/living-helsinki",
+      "publisher": "studies.silta.helsinki.fi",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-54966e2617bb66",
+      "title": "Student housing - Trondheim - NTNU",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.ntnu.edu/lifeandhousing/trondheim/sit-housing",
+      "publisher": "www.ntnu.edu",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-24c5966a177efd",
+      "title": "Favourable rental fee — Life at KU Leuven",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.kuleuven.be/english/education/life-at-ku-leuven/housing/students/residences/student-services-residence-halls/favourable-rental-fee",
+      "publisher": "www.kuleuven.be",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-7f2cbc3dac5bbe",
+      "title": "Frequently Asked Questions (FAQs) for VIRS students | Go Global",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://goglobal.ubc.ca/go-global/coming-ubc/visiting-international-research-students-virs/frequently-asked-questions-faqs",
+      "publisher": "goglobal.ubc.ca",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-6ad06c38baef7e",
+      "title": "Exchange studies at",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.kth.se/polopoly_fs/1.1230595.1725917877%21/Infoh%C3%A4fte%20Exchange%20A6%2024-25webb.pdf",
+      "publisher": "www.kth.se",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-f8b28f088ef4b9",
+      "title": "How much does it cost to live in France? | Campus France India",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.inde.campusfrance.org/faq/how-much-does-it-cost-to-live-in-france",
+      "publisher": "www.inde.campusfrance.org",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-6f532e68d76568",
+      "title": "Cost of living | Undergraduate study at The University of Manchester",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.manchester.ac.uk/study/undergraduate/fees-and-funding/cost-of-living/",
+      "publisher": "www.manchester.ac.uk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-88252951e5f62b",
+      "title": "Living costs in Bologna — University of Bologna",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.unibo.it/en/study/life-at-university-and-in-the-city/living-in-the-city/living-costs-in-bologna",
+      "publisher": "www.unibo.it",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-9339d81537d4e1",
+      "title": "Cost of Living - 台大國際事務處",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://admissions.ntu.edu.tw/fees-scholarships/cost-of-living/",
+      "publisher": "admissions.ntu.edu.tw",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-72651dc85f52f2",
+      "title": "Living Expenses/Financial Procedures | Website for International Students",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.u-tokyo.ac.jp/adm/inbound/en/finance-living.html",
+      "publisher": "www.u-tokyo.ac.jp",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-8124c933e633da",
+      "title": "SEOUL NATIONAL UNIVERSITYSeoul National",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://eng.snu.ac.kr/snu/common/file/fileDown.do?atchFileId=noticefile_20251&fileSn=1682",
+      "publisher": "eng.snu.ac.kr",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-f6b71eff95cfd2",
+      "title": "Cost of Living : NUS Graduate School (NUSGS)",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://nusgs.nus.edu.sg/cost-of-living/",
+      "publisher": "nusgs.nus.edu.sg",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-61fede4200aa81",
+      "title": "08 UCD OFFER PACK 2025",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.ucd.ie/global/t4media/UCD%20Offer%20Pack%202025.pdf",
+      "publisher": "www.ucd.ie",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-c885b2f5c81fcf",
+      "title": "Accommodation | ETH Zurich",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://ethz.ch/en/the-eth-zurich/working-teaching-and-research/working-environment/accommodation.html",
+      "publisher": "ethz.ch",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-559a1a85d772fd",
+      "title": "Living in Kuala Lumpur",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://study.um.edu.my/doc/brochures/PG%202024.pdf",
+      "publisher": "study.um.edu.my",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-1acc68db8c9db6",
+      "title": "FAQs | Full-time MBA | HKU MBA",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://mba.hkubs.hku.hk/full-time-mba-faqs/",
+      "publisher": "mba.hkubs.hku.hk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-ae26f18bef79cf",
+      "title": "Cost of living",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://study.unimelb.edu.au/student-life/cost-of-living",
+      "publisher": "study.unimelb.edu.au",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-1d06e7cacac8f4",
+      "title": "Essential information",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.auckland.ac.nz/assets/study/international-students/agent-resources/publications/International-Prospectus-2025.pdf",
+      "publisher": "www.auckland.ac.nz",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-e0c3e470b65878",
+      "title": "A great place to live and learn",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://oead.at/fileadmin/Dokumente/studyinaustria.at/Veranstaltungen/2026/Spotlight_NorthAmerica_PPP/FHO_25_26_Quick-Guide_EN.pdf",
+      "publisher": "oead.at",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-f0cbcf22adfbd4",
+      "title": "Cost of Living",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://admissions.kaust.edu.sa/about-kaust/cost-of-living",
+      "publisher": "admissions.kaust.edu.sa",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-d83786b5f7fc62",
+      "title": "Accommodation / Students Life / Resources / Main page - WUT International Students Office",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.students.pw.edu.pl/Resources/Students-Life/Accommodation",
+      "publisher": "www.students.pw.edu.pl",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-3cb9d4cd6a01bb",
+      "title": "Graduate Student Estimated Cost of Attendance | Student Services Center",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://studentservices.ncsu.edu/finances/estimated-cost-of-attendance/graduate-student-estimated-cost-of-attendance/",
+      "publisher": "studentservices.ncsu.edu",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-7e44217248e16d",
+      "title": "dtu.dk · budget living expenses.pdf",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://dtu.dk/english/-/media/dtu-endk/education/student-guide/living-in-denmark/budget-living-expenses.pdf",
+      "publisher": "dtu.dk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-ca19d1070d7792",
+      "title": "Visa for studying",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.make-it-in-germany.com/en/visa-residence/types/studying/print?%3A~%3Atext=During_your_time_at_university+jobs_for_an_unlimited_period.&cHash=0b5c3c863fa2d05e3580a89dc4060732",
+      "publisher": "www.make-it-in-germany.com",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-01308597f7947c",
+      "title": "Graduates of Austrian universities and universities of applied sciences",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/graduates/",
+      "publisher": "www.migration.gv.at",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-8307adea888c70",
+      "title": "Permit for temporary residence – graduate - Office for Foreigners - Gov.pl website",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.gov.pl/web/udsc-en/permit-for-temporary-residence--graduate",
+      "publisher": "www.gov.pl",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-3cfdd348729e93",
+      "title": "FAQ – Working",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.sem.admin.ch/en/faq-working",
+      "publisher": "www.sem.admin.ch",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-b7eaa150872af4",
+      "title": "Immigration Guidelines for Entry to the Hong Kong Special Administrative Region of the People's Republic of China | Immigration Department",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.immd.gov.hk/eng/services/visas/immigration-entry-guideline.html",
+      "publisher": "www.immd.gov.hk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-a0cf1db61ef3f5",
+      "title": "Education Malaysia Global Services",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://visa.educationmalaysia.gov.my/graduate-pass/",
+      "publisher": "visa.educationmalaysia.gov.my",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-7e8b98f8bfc05e",
+      "title": "Residence permit for orientation year | IND",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+      "publisher": "ind.nl",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-6baabbc91ecf76",
+      "title": "How long you can stay on a Post Study Work Visa :: Immigration New Zealand",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.immigration.govt.nz/work/requirements-for-work-visas/how-long-you-can-work-on-work-visas/how-long-you-can-stay-on-a-post-study-work-visa/",
+      "publisher": "www.immigration.govt.nz",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-4b2ca9b80a9d33",
+      "title": "Temporary Graduate visa (subclass 485) Post-Higher Education Work stream",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work?bk=HowTo",
+      "publisher": "immi.homeaffairs.gov.au",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-c55523ccc43d4c",
+      "title": "Dettaglio news",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/1929/Si-puo-convertire-un-permesso-di-soggiorno-per-studio-in-un-permesso-per-lavoro-",
+      "publisher": "integrazionemigranti.gov.it",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-774626fa480a90",
+      "title": "Annex 32 to the Royal Decree of 8 October 1981",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://dofi.ibz.be/sites/default/files/2026-05/Annex%2032_EN.pdf",
+      "publisher": "dofi.ibz.be",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-df3502bb78fcc0",
+      "title": "Residence card or VLS-TS - Job search/company creation",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=en",
+      "publisher": "www.service-public.gouv.fr",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-4ff899df7f45ad",
+      "title": "Post-graduation work permit: Who can apply - Canada.ca",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+      "publisher": "www.canada.ca",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-5c80d8f85f608f",
+      "title": "Graduate from an Institute of Higher Learning Seeking Employment in Singapore | Immigration & Checkpoints Authority",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/long-term-visit-pass/long-term-visit-pass-application-renewal/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore",
+      "publisher": "www.ica.gov.sg",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-1c276413787c4b",
+      "title": "goldcard.nat.gov.tw · foreign professionals act 2025 amendment .pdf",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://goldcard.nat.gov.tw/cms-uploads/foreign-professionals-act-2025-amendment-.pdf",
+      "publisher": "goldcard.nat.gov.tw",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-492da168b4d34b",
+      "title": "Study in Korea | Run by Korean Government",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+      "publisher": "studyinkorea.go.kr",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-779b955d57e71a",
+      "title": "Chapter 5. Status of Residence｜Study in Japan Official Website",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.studyinjapan.go.jp/en/work-in-japan/employment/status.html",
+      "publisher": "www.studyinjapan.go.jp",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-f21c02bbbdf540",
+      "title": "Want to apply: Job seekers - UDI",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/",
+      "publisher": "www.udi.no",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-fe786963d443ee",
+      "title": "ST7_en",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.nyidanmark.dk/-/media/Files/SIRI/Application-forms/Study/ST7_en.pdf",
+      "publisher": "www.nyidanmark.dk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-747d3cd729f826",
+      "title": "Apply for a residence permit to seek employment after completing your studies in Sweden – Swedish Migration Agency",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html?fileGuid=H38HGphgXgyVXdq3",
+      "publisher": "www.migrationsverket.se",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-f5416f490de114",
+      "title": "Jobseeker visit visa | The Official Platform of the UAE Government",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/jobseeker-visit-visa",
+      "publisher": "u.ae",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-c93c66d0d89c96",
+      "title": "Iscrizione agli esami CILS",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://cils.unistrasi.it/1/88/71/Iscrizione_agli_esami_CILS.htm",
+      "publisher": "cils.unistrasi.it",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-d3386d226bf88a",
+      "title": "English | Staatsexamens Nt2",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.staatsexamensnt2.nl/English",
+      "publisher": "www.staatsexamensnt2.nl",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-c624941f25cec4",
+      "title": "About Tisus - Stockholms universitet",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.su.se/english/divisions/tisus---test-in-swedish-for-university-studies/about-tisus",
+      "publisher": "www.su.se",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-f45ff4d5091b21",
+      "title": "Register for the test - Norwegian language test A1-B2 | HK-dir",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://prove.hkdir.no/en/norwegian-language-test-a1-b2/register-for-the-test-norwegian-a1-b2",
+      "publisher": "prove.hkdir.no",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-551f9062885bd3",
+      "title": "Om Prøve i Dansk 3 – indhold og bedømmelse",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://danskogproever.dk/borger/danskproever/om-proeve-i-dansk-3-indhold-og-bedoemmelse/",
+      "publisher": "danskogproever.dk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-fba092e72f102e",
+      "title": "National Certificates of Language Proficiency (YKI) | Finnish National Agency for Education",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.oph.fi/en/national-certificates-language-proficiency-yki",
+      "publisher": "www.oph.fi",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-47659e9ce27c4e",
+      "title": "Learn intensive Cantonese | Yale-China Chinese Language Academy, CUHK",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://yccla.cuhk.edu.hk/learn-cantonese-daytime",
+      "publisher": "yccla.cuhk.edu.hk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-f2eb98257b0d1f",
+      "title": "SIJIL KECE",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.mpm.edu.my/images/dokumen/calon-peperiksaan/skbmw/Arahan_Dan_Panduan_Pendaftaran_Calon_SKBMW_2026.pdf",
+      "publisher": "www.mpm.edu.my",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-837d8faf5d0edc",
+      "title": "Home - arabiccenter.ksaa.gov.sa",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://arabiccenter.ksaa.gov.sa/en/",
+      "publisher": "arabiccenter.ksaa.gov.sa",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-e886d60da7df23",
+      "title": "certyfikatpolski.pl · LO 2026 06 27 28 v2.pdf",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://certyfikatpolski.pl/wp-content/uploads/2026/04/LO_2026_06_27_28_v2.pdf",
+      "publisher": "certyfikatpolski.pl",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-e7c66bbb9422bc",
+      "title": "Structuring Machine Learning Projects | Coursera",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.coursera.org/learn/machine-learning-projects/",
+      "publisher": "www.coursera.org",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-8ef813e25ace40",
+      "title": "Building and Evaluating Advanced RAG - DeepLearning.AI",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.deeplearning.ai/courses/building-evaluating-advanced-rag",
+      "publisher": "www.deeplearning.ai",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-8fd33790d5ecbd",
+      "title": "HarvardX: Data Science: R Basics | edX",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.edx.org/learn/r-programming/harvard-university-data-science-r-basics?linked_from=autocomplete",
+      "publisher": "www.edx.org",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-1323008e1f6050",
+      "title": "Learn Data Analysis with Python – A Free 4-Hour Course",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.freecodecamp.org/news/learn-data-analysis-with-python-course",
+      "publisher": "www.freecodecamp.org",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-2cf0c9361ebd87",
+      "title": "CS 229: Machine Learning (Course handouts)",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://cs229.stanford.edu/materials.html-withcomments",
+      "publisher": "cs229.stanford.edu",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-bfa5415d9397e0",
+      "title": "Introduction to Machine Learning Problem Framing  |  Google for Developers",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://developers.google.com/machine-learning/problem-framing",
+      "publisher": "developers.google.com",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-d8e55591f3fcfa",
+      "title": "Software and Applications Programmers | Jobs and Skills Australia",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations/2613-software-and-applications-programmers",
+      "publisher": "www.jobsandskills.gov.au",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-322f17179657d7",
+      "title": "BIS Safety Software - Junior Data Analyst",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b",
+      "publisher": "jobs.lever.co",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-9fd9d7cf42ef3a",
+      "title": "ShyftLabs - Associate AI Engineer",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://jobs.lever.co/shyftlabs/1a665cf5-1f3f-4610-be00-b46ffa13a675",
+      "publisher": "jobs.lever.co",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-32c5d1b3ef9121",
+      "title": "Tuition Fee & Finances",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
+      "publisher": "www.tudelft.nl",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-cfe334597cb792",
+      "title": "www.aus.edu · american university of sharjah graduate catalog 2026 2027 0.pdf",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.aus.edu/sites/default/files/publications/pdf/american-university-of-sharjah-graduate-catalog-2026-2027_0.pdf",
+      "publisher": "www.aus.edu",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-6f5512289212c7",
+      "title": "Options for Alien STEM Professionals to Work in the United States | USCIS",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.uscis.gov/working-in-the-united-states/options-for-alien-stem-professionals-to-work-in-the-united-states",
+      "publisher": "www.uscis.gov",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-6bc28c4118bf20",
+      "title": "Employment of Non-Saudis | Ministry of Human Resources and Social Development",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.hrsd.gov.sa/en/%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86",
+      "publisher": "www.hrsd.gov.sa",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-17b166acc3bc2b",
+      "title": "Department of Mathematics - MSc DSML (Prospective Students)",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.math.nus.edu.sg/cdsml/ms-dsml/dsml-prospective-students/",
+      "publisher": "www.math.nus.edu.sg",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-e1e9c0499a9cb7",
+      "title": "Master of Science in Data Science and Machine Learning",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.math.nus.edu.sg/wp-content/uploads/sites/4/2026/05/MDSML-AY2027-International-Students.pdf",
+      "publisher": "www.math.nus.edu.sg",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-2934b6b5628a48",
+      "title": "Master's programmes in English - NTNU",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.ntnu.edu/studies/international/master",
+      "publisher": "www.ntnu.edu",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-bdcb13b82585ac",
+      "title": "Applying to KAUST | King Abdullah University",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.kaust.edu.sa/en/study/applying-to-kaust/",
+      "publisher": "www.kaust.edu.sa",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-98470ff4bc64de",
+      "title": "Admissions - International master's programmes - NTNU",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.ntnu.edu/studies/imp/how_to_apply",
+      "publisher": "www.ntnu.edu",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-f37323d7a3665f",
+      "title": "Fees and funding for paying students enrolled in a DTU study programme",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://dtu.dk/english/education/graduate/fees-and-funding",
+      "publisher": "dtu.dk",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-17344c4fc15174",
+      "title": "Data Engineering and Analytics - Master of Science (M.Sc.) - TUM",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://www.tum.de/en/studies/degree-programs/detail/data-engineering-and-analytics-master-of-science-msc?cHash=5c16cce2688681f5cdfdb0088312f4d0&departments=Computer-+und+Data+Science%2C+Mathematik%3BKI+und+Robotik&graduation=Master",
+      "publisher": "www.tum.de",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
+    },
+    {
+      "id": "src-ab73ac7ec65cb7",
+      "title": "Government of Ireland / HEA",
+      "page": null,
+      "sources": [],
+      "status": "Official source",
+      "id_origin": "nexus-authored",
+      "original_id": null,
+      "source_ids": [],
+      "snapshot_date": "2026-12-06",
+      "url": "https://hea.ie/assets/uploads/2025/12/2026-GOI-IES-FAQs.pdf",
+      "publisher": "hea.ie",
+      "accessed": "2026-12-06",
+      "publication_date": null,
+      "citation_numbers": [],
+      "reliability": "primary_publisher",
+      "provenance": "Publisher listing or guidance reviewed for the cited field. Dates and scope are recorded separately."
     }
   ]
 }

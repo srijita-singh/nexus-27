@@ -1,40 +1,21 @@
-# NEXUS / 27 v1.0.0 release QA
+# Application tests · 2.0.0
 
-Tested 5 December 2026 in Chromium 158. Both the downloadable HTML with networking disabled and the deployed GitHub Pages application passed the regression checks below. Hosted tests used a fresh browser context with no GitHub session. Optional provider calls used a controlled mock.
+The release candidate was exercised in Chromium 158.0.8127.107 using Playwright, with an offline standalone file and a temporary HTTP origin serving the PWA under /nexus-27/. Synthetic workspace data was confined to isolated browser profiles. The repository screenshots show the candidate with an empty workspace.
 
-| Width × height | Module layouts checked | Result |
-| --- | ---: | --- |
-| 1440 × 930 | 17 | Pass |
-| 1280 × 900 | 17 | Pass |
-| 768 × 1024 | 17 | Pass |
-| 390 × 844 | 17 | Pass |
-| 360 × 800 | 17 | Pass |
+| Test area | Result |
+|---|---|
+| 1440, 1280, 1024, 768, 390 and 360 CSS pixels | Each module rendered without document-level horizontal overflow. Responsive menu and theme changes passed. |
+| Research and navigation | All 20 modules and 2,509 research records opened. Search, country and funding filters, comparisons, source inspection and personal search passed. |
+| Academic and funding checks | English thresholds, marked missing evidence, recorded cohort-band comparison, work-duration and graduation checks passed. |
+| Finance | Itemised and aggregate costs, cash vs expenditure, priced accommodation transfers, zero-interest loans, amortised repayments and both grace-interest models passed. |
+| Career and learning | Course workload limits, four-part language practice, skill states, editable project tasks, career links and seven decision pathways passed. |
+| Applications | Dossier and offer edits, dated replies, calendar reminders, CSV, print output and leap-day ICS ending on the next date passed. |
+| Workspace | A stored v1 workspace migrated to v2 with its fields preserved. The rollback copy was retained. Export, reset, import, storage denial and invalid-file rejection passed. |
+| Research updates | A cited local update appeared on its target record. A package with an unknown record was declined and personal progress remained available. |
+| Offline and updates | Service worker installed on a scoped test origin. Offline reload and module navigation passed. A changed worker produced an update prompt; accepting it preserved local notes. |
+| Optional AI | An isolated mock endpoint returned text. Its synthetic key did not enter workspace JSON. |
+| Runtime and keyboard | Regression run completed without console exceptions or unexpected external requests. Keyboard search, dialog dismissal and printable programme profiles passed. |
 
-At each width the tests opened every module and checked for page-level horizontal overflow. They exercised the drawer at all three narrow widths. The full interaction suite ran at desktop size. Separate keyboard checks covered the skip link, global search, Escape dismissal, a main heading on each view, labelled form inputs and named visible buttons.
+Headless Chromium can test manifest contents, worker registration, cache updates and offline navigation. Native OS installation dialogs, screen-reader usability and Safari/Firefox rendering were not independently tested. Social metadata and the PNG are testable as public HTTP resources. WhatsApp, LinkedIn, Telegram and Discord maintain their own preview caches.
 
-## Regression results
-
-- All 17 modules opened with the expected public data.
-- Destination search, empty state, affordability filter, comparison and weighted decision engine.
-- University sorting, four-way comparison, academic match, persistent application, shortlist CSV and print.
-- Funding type filters, dated award amounts, EPOS and Chevening eligibility checks.
-- Financial model, reserve/deposit/visa separation, dated FX, all stress levels, saved CSV, itemisation and invalid award duration.
-- Arrival cost transfer and part-time income calculation.
-- Skills, native language scales, custom portfolio milestones and career links.
-- Calendar/reminders, notes, readiness, local persistence, validated import/export/reset round-trip.
-- Offline assistant, global personal search, source inspection and all 484 record dialogs.
-- Desktop, tablet and phone widths; mobile navigation, themes, no unexpected requests and no console exceptions.
-- External provider request/response tested against a mock endpoint.
-- Storage-denied memory fallback.
-
-## Integrity and privacy
-
-All 31 datasets, 484 records, 79 distinct source records, 111 explicit source references, 36 numbered citations, 26 destinations and 43 skills passed structural checks. The source objects and their order match the private original. The public research JSON is equal to the embedded payload. The only changed record identifier belongs to the blank public applicant template. The public export preserves the supplied source-membership caveat and the German visa-proof discrepancy.
-
-Public files were checked for private applicant details, embedded credentials and workspace backups. Only the public application, research, artwork, release documentation and fresh empty-workspace screenshots are distributed. Local profile data, notes and financial plans stay in browser storage. The provider test confirmed that a test credential was excluded from the workspace. The optional provider requires an HTTPS endpoint, refuses credential-bearing URLs and redirects, sends only after confirmation, and renders output as text. Application external links allow HTTP(S). Invalid backup imports leave the existing workspace intact.
-
-## Sharing and scope
-
-The production HTML supplies canonical, Open Graph and large-image Twitter card tags directly in its head. The document, research files and image assets were retrieved over HTTPS without signing in. The banner is 1200 × 630. Platform rendering, cache expiry and link-preview settings vary by client. A preview already cached by a service may persist after a deployment.
-
-Testing covers Chromium, its storage-denied fallback and a mock chat-completions provider. It does not certify assistive technology compatibility, real iOS/Android devices, production AI providers, or current admissions and visa rules.
+The release includes reproducible checks for the data, original features and new workflows. Run them from a git checkout with the v1.0.0 tag. The browser suites use Python Playwright and Chromium. Set CHROME_BIN if using an explicit Chromium binary. These tools are only needed for maintenance and testing.

@@ -1,7 +1,7 @@
 'use strict';
 const scopeURL=new URL(self.registration.scope);
 const prefix='nexus27:'+scopeURL.pathname+':';
-const cacheName=prefix+'4850abf3046a0837';
+const cacheName=prefix+'57f8caffeb2136b0';
 const assets=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./assets/favicon.svg','./assets/apple-touch-icon.png'];
 const urls=assets.map(p=>new URL(p,scopeURL).href);
 self.addEventListener('install',ev=>ev.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(urls.map(url=>new Request(url,{cache:'reload'}))))));
