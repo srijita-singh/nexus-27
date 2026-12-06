@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NEXUS field evidence by dataset, record ID and field",
+  "description": "Source observations are stored independently of the original catalogue. STALE is computed at display time. Disagreeing source values yield CONFLICT. Fields without observations resolve to an unverified field with null provenance.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "fields"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/observation"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "array",
+            "object"
+          ]
+        },
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "PARTIAL",
+            "UNVERIFIED"
+          ]
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "source_type": {
+          "enum": [
+            "university",
+            "government",
+            "official_body",
+            "secondary",
+            "archive",
+            "community"
+          ]
+        },
+        "retrieved_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "last_reviewed_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "ai_summarised": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "value",
+        "status",
+        "source_url",
+        "source_type",
+        "retrieved_on",
+        "last_reviewed_on",
+        "ai_summarised"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "VERIFIED"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source_type": {
+                "enum": [
+                  "university",
+                  "government",
+                  "official_body"
+                ]
+              },
+              "ai_summarised": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "source_type": {
+                "const": "community"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "status": {
+                "const": "UNVERIFIED"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

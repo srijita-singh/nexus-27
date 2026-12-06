@@ -107,6 +107,7 @@ function repayment(x){
  return {opening,payment,paidEarly,interest:n*payment+paidEarly-p};
 }
 function loanReview(b){
+ b=evidencedBudget(b);
  const x=extValues('loan',b.country),v=calc(b),m=t=>money(t,b.currency),debt=repayment(x);
  const haveLiving=b.mode==='aggregate'?b.envelope!=null:living.every(k=>b[k]!=null);
  const inflation=haveLiving&&filled(x,['inflation'])?Array.from({length:b.months},(_,i)=>v.mo*Math.pow(1+Number(x.inflation)/100,Math.floor(i/12))).reduce((a,b)=>a+b,0):null;
@@ -185,6 +186,7 @@ extModule('maintenance','Research maintenance','book',3,maintenance);
 extDefine('cashExtras',ccValid,{application:extNum('Additional application charges'),permit:extNum('Additional residence-permit charges'),books:extNum('Total additional study materials'),mobile:extNum('Additional monthly internet and mobile'),transfer:extNum('Amount to remit'),transferPercent:extNum('Conversion charge (%)',100),transferFlat:extNum('Flat remittance charges'),delay:extNum('Stipend delay in months',120),opp:extNum('Total foregone net earnings during study')});
 A.moreCosts=id=>extForm('cashExtras',id,ct(id)+' · costs and timing',small('All fields use '+get('countries',id).currency+'. Include only expenses omitted from your current plan. Use 0 for costs already included in your living envelope. Model delayed payments as eventual arrears.'));
 function extendedCash(b){
+ if(b.evidencePolicy==='reviewed')return box('Whole-programme stress test',small('Personal financing, remittance and future-income assumptions are excluded from this reviewed-cost scenario. Select Include planning estimates to view the stress test.'));
  const x=extValues('cashExtras',b.country),l=extValues('loan',b.country),v=calc(b),debt=repayment(l),fmt=n=>money(n,b.currency);
  const inputs=['application','permit','books','mobile','transfer','transferPercent','transferFlat'];
  const extras=filled(x,inputs)?+x.application+Number(x.permit)+Number(x.books)+x.mobile*b.months+x.transfer*x.transferPercent/100+Number(x.transferFlat):null;
@@ -233,4 +235,160 @@ const domains={Universities:['countries','universities','programmes','admission_
 A.domainExport=name=>{const data=Object.fromEntries(domains[name].map(k=>[k,D[k]])),ids=new Set(Object.values(data).flatMap(rows=>rows.flatMap(x=>x.source_ids)));download('NEXUS_27_'+name.toUpperCase()+'.json',JSON.stringify({edition:'2.0.0',review_date:R.metadata.latest_review,data,sources:D.sources.filter(s=>ids.has(s.id)),...(name==='Finance'?{fx:R.fx,fx_date:R.date}:{})},null,2))};
 extAfter('method',()=>sec('Download research by subject')+buttons(...Object.keys(domains).map(k=>btn('domainExport',k,e(k+' JSON'))))+go('maintenance','Open research maintenance'));
 extAfter('countries',()=>{if(F.ctab!=='Decision weights')return '';const entries=D.countries.filter(c=>!W.country||c.id===W.country).map(c=>{const ps=D.programmes.filter(p=>p.country===c.id),criteria=[ps.length>0,ps.some(p=>p.tuition),ps.some(p=>p.deadline),D.housing_evidence.some(h=>h.country===c.id&&h.monthly_min!=null),D.graduate_routes.some(x=>x.country===c.id)];return {c,criteria,score:criteria.filter(Boolean).length}}).sort((a,b)=>b.score-a.score||a.c.title.localeCompare(b.c.title));return sec('Evidence available for a decision')+small('One point each for a listed programme, a programme tuition field, a dated deadline, priced monthly housing evidence and a graduate-route review. The five-point count measures research coverage. Personal affordability still depends on your budget.')+table(['Destination','Documented criteria','Evidence still needed'],entries.map(({c,criteria,score})=>[rec('countries',c.id,c.title),score+' / 5',e(['programme','tuition','deadline','monthly housing','graduate route'].filter((_,i)=>!criteria[i]).join(', ')||'Inspect the scope and date of each source')]))});
-const feeProgramme=A.pbudget;A.pbudget=id=>{feeProgramme(id);const p=get('programmes',id),b=budget();if(!b.tuition&&p.tuition_amount&&p.tuition_period==='year'&&p.tuition_currency===b.currency&&confirm('Use the published fee of '+money(p.tuition_amount,b.currency)+' per year in this draft? Check your fee category.')){b.tuition=p.tuition_amount;W.drafts[b.country]=b;save();render()}};
+const feeProgramme=A.pbudget;A.pbudget=id=>{feeProgramme(id);const p=get('programmes',id),b=budget();if(!b.tuition&&p.tuition_amount&&p.tuition_period==='year'&&p.tuition_currency===b.currency&&confirm('Use the published fee of '+money(p.tuition_amount,b.currency)+' per year in this draft? Check your fee category.')){b.tuition=p.tuition_amount;b.feeEvidenceId=p.id;W.drafts[b.country]=b;save();render()}};
+
+// Field-level evidence augments the frozen public records and is embedded for offline use.
+const evidenceBook=JSON.parse(document.querySelector('#field-evidence').textContent);
+const officialTypes=new Set(['university','government','official_body']);
+const evidenceLabels={
+ VERIFIED:'An official source supports this field.',
+ PARTIAL:'The evidence is secondary, provisional or incomplete.',
+ UNVERIFIED:'Needs verification.',
+ STALE:'The official field review has expired.',
+ CONFLICT:'Cited values disagree. Inspect both before using either.'
+};
+function evidenceBadge(status){
+ const tone={VERIFIED:'good',PARTIAL:'warn',UNVERIFIED:'warn',STALE:'warn',CONFLICT:'bad'}[status];
+ return '<span class="badge '+tone+'" title="'+e(evidenceLabels[status])+'">'+e(status)+'</span>';
+}
+function evidenceExpiry(day,months){
+ const [year,month,date]=day.split('-').map(Number);
+ const last=new Date(Date.UTC(year,month-1+months+1,0));
+ last.setUTCDate(Math.min(date,last.getUTCDate()));
+ return last.toISOString().slice(0,10);
+}
+function fieldEvidence(dataset,record,key,asOf=today()){
+ const base={value:null,status:'UNVERIFIED',source_url:null,retrieved_on:null,last_reviewed_on:null,ai_summarised:false,observations:[]};
+ const supplied=evidenceBook.fields[dataset]?.[record.id]?.[key]||[];
+ const community=dataset==='reddit_insights';
+ if(!supplied.length){
+  // A citation attached to a whole report does not establish a field-level review.
+  if(community){
+   const citation=(record.source_ids||[]).map(id=>get('sources',id)).find(s=>s&&s.url);
+   return {...base,value:record[key]??null,source_url:record.url||citation?.url||null,retrieved_on:citation?.accessed||null,ai_summarised:record.ai_summarised===true};
+  }
+  return base;
+ }
+ const observations=supplied.map(o=>{
+  let status=o.status;
+  if(community||o.source_type==='community')status='UNVERIFIED';
+  else if(status==='VERIFIED'&&(o.ai_summarised||!officialTypes.has(o.source_type)))status='PARTIAL';
+  if(status==='VERIFIED'){
+   const shortReview=['student_visa_rules','post_study_work','graduate_routes','tuition_fees'].includes(dataset)||/fee|tuition|visa|proof_amount/i.test(key);
+   if(asOf>evidenceExpiry(o.last_reviewed_on,shortReview?6:12))status='STALE';
+  }
+  return {...o,status};
+ });
+ const first=observations[0], values=new Set(observations.map(o=>JSON.stringify(o.value)));
+ if(!community&&values.size>1)return {...base,status:'CONFLICT',observations,ai_summarised:observations.some(o=>o.ai_summarised)};
+ const order=['VERIFIED','PARTIAL','STALE','UNVERIFIED'];
+ const best=observations.reduce((a,b)=>order.indexOf(a.status)<=order.indexOf(b.status)?a:b,first);
+ return {...best,observations};
+}
+function evidenceCitation(o){
+ return (o.source_url?link(o.source_url,'Source'):'Source unknown')+
+  ' · retrieved '+e(o.retrieved_on||'unknown')+' · reviewed '+e(o.last_reviewed_on||'unknown')+
+  (o.ai_summarised?' · AI-summarised':'');
+}
+function evidenceMark(dataset,record,key){
+ return record?evidenceBadge(fieldEvidence(dataset,record,key).status):evidenceBadge('UNVERIFIED');
+}
+function evidenceInspector(dataset,record){
+ const listed=Object.keys(record).filter(k=>!omit.includes(k)||k==='title');
+ return table(['Field','Recorded value','Field evidence'],listed.map(key=>{
+  const fact=fieldEvidence(dataset,record,key);
+  let notes=fact.observations.length?fact.observations.map(o=>e(show(o.value))+' · '+evidenceCitation(o)).join('<br>'):evidenceCitation(fact);
+  if(fact.status==='UNVERIFIED'&&!fact.source_url)notes+=' · Needs verification';
+  return [e(nice(key)),e(show(record[key])),evidenceBadge(fact.status)+'<br>'+notes];
+ }));
+}
+const previousRecordInspector=openRecord;
+openRecord=function(dataset,id,remember=true){
+ previousRecordInspector(dataset,id,remember);
+ const r=get(dataset,id);if(!r)return;
+ const reviewed=evidenceBook.fields[dataset]?.[id]||{};
+ const conflicts=Object.keys(reviewed).filter(k=>fieldEvidence(dataset,r,k).status==='CONFLICT');
+ const notice=conflicts.map(k=>call(evidenceBadge('CONFLICT')+' '+e(nice(k))+': '+fieldEvidence(dataset,r,k).observations.map(o=>e(show(o.value))+' · '+evidenceCitation(o)).join('<br>'))).join('');
+ $('#mb').insertAdjacentHTML('afterbegin',notice+'<details data-evidence="'+e(dataset+'|'+id)+'"><summary>Field evidence and sources</summary></details>');
+};
+document.addEventListener('toggle',ev=>{
+ const el=ev.target;
+ if(!el.open||!el.dataset?.evidence||el.childElementCount>1)return;
+ const [k,id]=el.dataset.evidence.split('|');
+ el.insertAdjacentHTML('beforeend',evidenceInspector(k,get(k,id)));
+},true);
+extAfter('method',()=>{
+ if((F.mtab||'Methodology')!=='Methodology')return '';
+ return sec('How field evidence is assessed')+rows(Object.entries(evidenceLabels).map(([status,label])=>evidenceBadge(status)+' '+e(label)))+
+  small('Fees and visa rules expire after six calendar months from field review. Other official fields expire after twelve. Open Field evidence and sources on any research record to inspect retrieval dates and disagreements. Original record labels describe the original research. A missing field review is shown as Needs verification.')+
+  small('Community observations stay unverified. Independent official evidence must support the particular field. AI-summarised observations are labelled and cannot establish VERIFIED. Planning estimates and outstanding source conflicts are excluded in reviewed-cost mode.');
+});
+const containsSamples=Object.values(D).some(records=>records.some(r=>r.is_sample===true));
+if(containsSamples)$('#main').insertAdjacentHTML('beforebegin',call('Sample data is present in this catalogue.'));
+function programmeFactBadge(p,label){
+ const entry=get('admission_requirements','entry-'+p.id),u=get('universities',p.university);
+ const own={Programme:'title',Duration:p.months?'months':'duration_note','Teaching language':'language',Tuition:'tuition',Deadline:'deadline','Research difficulty':'difficulty','Programme-linked funding':'associated_funding',Country:'country'};
+ const admissions={'Academic requirements':'academic','Mathematics credits':'math_credits','Programming credits':'programming_credits',English:'ielts',GRE:'gre'};
+ if(own[label])return evidenceMark('programmes',p,own[label]);
+ if(admissions[label])return evidenceMark('admission_requirements',entry,admissions[label]);
+ if(label==='Institution'||label==='City')return evidenceMark('universities',u,label==='City'?'city':'title');
+ return evidenceBadge('UNVERIFIED');
+}
+function programmeEvidenceFacts(p){
+ return '<dl class="fields">'+pFacts(p).map(([label,value])=>'<div><dt>'+e(label)+'</dt><dd>'+e(show(value))+' '+programmeFactBadge(p,label)+'</dd></div>').join('')+'</dl>';
+}
+const evidenceCosts=['tuition','envelope',...living,...once,...liq,'tuitionNow','waiver','stipend','awardNow'];
+function validBudgetEvidence(b){
+ if(b.evidencePolicy!==undefined&&!['planning','reviewed'].includes(b.evidencePolicy))return false;
+ if(b.feeEvidenceId===undefined)return true;
+ const p=typeof b.feeEvidenceId==='string'&&get('programmes',b.feeEvidenceId);
+ return !!p&&p.country===b.country&&p.id===b.programme&&p.tuition_period==='year'&&p.tuition_currency===b.currency&&p.tuition_amount===b.tuition;
+}
+function budgetCostFact(b,k){
+ if(k==='tuition'&&b.feeEvidenceId&&validBudgetEvidence(b)){
+  const p=get('programmes',b.feeEvidenceId);
+  // The numeric amount, currency and billing period must all support this annual cost.
+  const facts=['tuition_amount','tuition_currency','tuition_period'].map(key=>fieldEvidence('programmes',p,key));
+  return facts.find(o=>o.status!=='VERIFIED')||facts[0];
+ }
+ return {status:'UNVERIFIED',source_url:null,retrieved_on:null,last_reviewed_on:null};
+}
+function budgetPolicyLabel(b){return b.evidencePolicy==='reviewed'?'Current verified costs only':'Includes planning assumptions';}
+function activeCosts(b){
+ const inactive=new Set(b.mode==='aggregate'?living:['envelope']);
+ return evidenceCosts.filter(k=>!inactive.has(k)&&b[k]!=null);
+}
+function excludedCosts(b){
+ return b.evidencePolicy==='reviewed'?activeCosts(b).filter(k=>budgetCostFact(b,k).status!=='VERIFIED'):[];
+}
+function evidencedBudget(b){
+ if(b.evidencePolicy!=='reviewed')return b;
+ const result={...b};for(const key of excludedCosts(b))result[key]=null;
+ return result;
+}
+function budgetEvidenceNote(b){
+ const keys=activeCosts(b),excluded=excludedCosts(b);
+ const hasVerified=keys.some(k=>budgetCostFact(b,k).status==='VERIFIED');
+ const message=b.evidencePolicy==='reviewed'?
+  (excluded.length?'Excluded from expenditure, funding and arrival calculations: '+excluded.map(k=>amt[k]).join(', ')+'. ':'')+
+  (hasVerified?'Unknown inputs leave a partial subtotal.':'No verified cost inputs. A zero subtotal represents no counted costs. The full cost is unknown.'):
+  'Unverified entries, including personal amounts and legacy estimates, are included when entered. Choose “Only current verified costs” to exclude them.';
+ return call('<strong>'+e(budgetPolicyLabel(b))+'</strong> · '+e(message)+
+  '<details><summary>Evidence for cost inputs</summary>'+table(['Input','Entered amount','Evidence'],keys.map(k=>{
+   const fact=budgetCostFact(b,k);
+   return [e(amt[k]),e(money(b[k],b.currency)),evidenceBadge(fact.status)+' '+(fact.source_url?evidenceCitation(fact):'No field citation')];
+  }))+'</details>')+small('Duration, available cash and dated FX are scenario assumptions. Visa proof is a separate liquidity reference. Loan illustrations use personal assumptions.');
+}
+function countryFactBadge(c,label){
+ const revision=D.research_revisions.find(r=>r.linked_records.includes('student_visa_rules|visa-'+c.id));
+ if(label==='Visa proof'&&revision)return evidenceMark('research_revisions',revision,'finding');
+ if(label==='Visa proof')return evidenceMark('student_visa_rules',get('student_visa_rules','visa-'+c.id),'proof_amount');
+ if(label==='Post-study route'){
+  const route=c.id==='GB'?get('research_revisions','uk-graduate-duration'):D.graduate_routes.find(r=>r.country===c.id);
+  return route?evidenceMark(c.id==='GB'?'research_revisions':'graduate_routes',route,c.id==='GB'?'finding':'route_scope'):evidenceBadge('UNVERIFIED');
+ }
+ return evidenceBadge('UNVERIFIED');
+}
+function countryEvidenceFacts(c){
+ return '<dl class="fields">'+countryFacts(c).map(([label,value])=>'<div><dt>'+e(label)+'</dt><dd>'+e(show(value))+' '+countryFactBadge(c,label)+'</dd></div>').join('')+'</dl>';
+}

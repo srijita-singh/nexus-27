@@ -51,3 +51,7 @@ First standalone release. The research snapshot is dated 4 December 2026.
 ### Release verification
 
 Offline end-to-end checks covered desktop, tablet and phone widths, every navigation destination and every supplied record dialog. Financial test cases checked exact outputs, unknown costs, itemised/aggregate exclusivity, award duration and currency stress. Import/export tests restored personal data after a reset and confirmed that invalid input left the prior workspace intact. The optional provider protocol was tested against a mock. See the README for tested browser scope.
+
+## Research workspace update · 6 December 2026
+
+Added field-level evidence, reversible reviewed-cost calculations, explainable filters, filter presets, historical timelines, private community curation, optional scheduled metadata collection, dated exchange-rate quotes and local approval of published source observations. The original research JSON files and workspace storage key are preserved.

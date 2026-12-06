@@ -1,0 +1,41 @@
+name: Refresh research observations
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: nexus-research-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check public programme evidence
+        run: python3 watch_research.py
+      - name: Collect approved Reddit metadata
+        id: reddit
+        continue-on-error: true
+        env:
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+        run: python3 refresh_community.py
+      - name: Publish observations for review
+        shell: bash
+        run: |
+          git add -- research-proposals.json community-feed.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh sourced observations for review"
+            git push origin HEAD:main
+          fi
+      - name: Report collector errors
+        if: steps.reddit.outcome == 'failure'
+        run: exit 1
