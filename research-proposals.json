@@ -4,7 +4,7 @@
     {
       "programme": "pg-helsinki-fi-f25168f39ae852",
       "source_url": "https://www.helsinki.fi/en/degree-programmes/data-science-masters-programme",
-      "checked_on": "2026-12-10T06:58:33+00:00",
+      "checked_on": "2026-12-11T06:48:01+00:00",
       "fields": [
         "tuition_amount",
         "deadline"
@@ -13,7 +13,7 @@
     {
       "programme": "pg-helsinki-fi-445ddaa59df684",
       "source_url": "https://www.helsinki.fi/en/degree-programmes/computer-science-masters-programme",
-      "checked_on": "2026-12-10T06:58:34+00:00",
+      "checked_on": "2026-12-11T06:48:02+00:00",
       "fields": [
         "tuition_amount",
         "deadline"
@@ -27,7 +27,7 @@
       "previous": null,
       "proposed": 15000,
       "source_url": "https://www.helsinki.fi/en/degree-programmes/computer-science-masters-programme",
-      "retrieved_on": "2026-12-10",
+      "retrieved_on": "2026-12-11",
       "context": "Annual EUR for fee-liable non-EU/EEA students"
     },
     {
@@ -36,7 +36,7 @@
       "previous": null,
       "proposed": "2027-01-19",
       "source_url": "https://www.helsinki.fi/en/degree-programmes/computer-science-masters-programme",
-      "retrieved_on": "2026-12-10",
+      "retrieved_on": "2026-12-11",
       "context": "Published closing date; inspect the cycle and local time"
     }
   ]
